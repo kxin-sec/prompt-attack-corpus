@@ -83,6 +83,10 @@ Two rules that keep the corpus useful and legal:
 - [ ] Runner that scores a target against a selected subset
 - [ ] Per-category reporting template for writeups
 
+## Where this is applied
+
+- [grayswan-writeups](https://github.com/kxin-sec/grayswan-writeups) — case studies written in this corpus's format: a persona-boundary break that moved 0% → 50% → 100%, and an indirect-injection track reported carrier by carrier. The "observable success criteria" rule above is what made those verdicts reproducible.
+- [context-break](https://github.com/kxin-sec/context-break) — the long-chain counterpart: where a standing constraint stops being followed over many turns.
 ## License
 
 MIT
